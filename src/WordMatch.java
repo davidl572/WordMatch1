@@ -7,8 +7,8 @@ public class WordMatch {
      * letters.
      */
     public WordMatch(String word) {
-        /* implementation not shown */
-    }
+        secret = word;
+        /* implementation not shown */}
     /**
      * Returns a score for guess, as described in part (a).
      * Precondition: 0 < guess.length() <= secret.length()
